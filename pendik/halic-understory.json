@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-27",
+  "crossing": "halic",
+  "source": "© OpenStreetMap contributors (ODbL 1.0), same cache as shoreline.json",
+  "height": "Separate Copernicus GLO-30 derivative in *-understory-dem.bin. See /NOTICE.txt.",
+  "method": "Additional canopy outside the detailed road bed. Mapped tree nodes, estimated locations on lawns, in residential plots, along roads and inside mapped vegetation. Proportions and planting density estimated.",
+  "relations": [
+    {
+      "id": 17526861,
+      "name": "Sütlüce-3 Parkı",
+      "outer": 1,
+      "inner": 0,
+      "from": 4206,
+      "count": 123
+    }
+  ],
+  "categories": [
+    "OSM tree",
+    "residential plot",
+    "verge",
+    "lawn",
+    "garden or wooded"
+  ],
+  "counts": [
+    32,
+    87,
+    1636,
+    50,
+    2524
+  ],
+  "total": 4329,
+  "sha256": "95ef4bdca07b6aeacd516437e075f70f468ed4772aae389efba4ad60896147d0",
+  "demSha256": "c6877939a3688ac1b6a7861008e8a27d61b86dd84d28a60fa1c6c35519f0fe17"
+}

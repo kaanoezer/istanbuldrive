@@ -1,0 +1,47 @@
+{
+  "asset": "Old Tyre",
+  "source": "https://polyhaven.com/a/old_tyre",
+  "license": "CC0-1.0",
+  "licenseURL": "https://polyhaven.com/license",
+  "files": {
+    "old_tyre_1k.gltf": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/old_tyre/old_tyre_1k.gltf",
+      "size": 2734,
+      "sha256": "ba7b417eb3dc747c356ac3cd1f125754755684eb664737a9f1fc9e490c0b766e"
+    },
+    "old_tyre_diff_1k.jpg": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/old_tyre/old_tyre_diff_1k.jpg",
+      "size": 650708,
+      "sha256": "0e34ce658c0844c0c94022233226d495930d514c917a5fa15ffee4760567439e"
+    },
+    "old_tyre_arm_1k.jpg": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/old_tyre/old_tyre_arm_1k.jpg",
+      "size": 776823,
+      "sha256": "3bcf192f5b99a7a574f9e21e75927043e6726c601a5da15e3210a31db05e12d4"
+    },
+    "old_tyre.bin": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/old_tyre/old_tyre.bin",
+      "size": 84160,
+      "sha256": "659e7982c2de92ca1d13194c97bf112b6dec22d91daecc88e3912d37ce1b7252"
+    },
+    "old_tyre_nor_gl_1k.jpg": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/old_tyre/old_tyre_nor_gl_1k.jpg",
+      "size": 722778,
+      "sha256": "34b716e140408985ddbab7d4bf1d8d430edf834cd2fd4639d82b14cb393fa73e"
+    }
+  },
+  "outputs": {
+    "public/pendik/materials/vehicle10-diff.webp": {
+      "size": 28638,
+      "sha256": "0c2ef05d2c7a880798ed45a6556f1b1b0554525355ce63f011648eb5089946a5"
+    },
+    "public/pendik/materials/vehicle10-arm.webp": {
+      "size": 58160,
+      "sha256": "4d24eeff38f196748b6cd9760219c41dee311f163088212541e2d77aa9545780"
+    },
+    "public/pendik/materials/vehicle10-nor_gl.webp": {
+      "size": 70598,
+      "sha256": "533702d1de8d9ca0b9cb2a8eeb779992e116b236874aa7a0c4b2c01ec9db4a3a"
+    }
+  }
+}

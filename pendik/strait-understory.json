@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-27",
+  "crossing": "strait",
+  "source": "© OpenStreetMap contributors (ODbL 1.0), same cache as shoreline.json",
+  "height": "Separate Copernicus GLO-30 derivative in *-understory-dem.bin. See /NOTICE.txt.",
+  "method": "Additional canopy outside the detailed road bed. Mapped tree nodes, estimated locations on lawns, in residential plots, along roads and inside mapped vegetation. Proportions and planting density estimated.",
+  "relations": [
+    {
+      "id": 6606776,
+      "name": "Yıldız Parkı",
+      "outer": 1,
+      "inner": 3,
+      "from": 7916,
+      "count": 3490
+    },
+    {
+      "id": 8310514,
+      "name": "Hüseyin Avni Paşa Korusu",
+      "outer": 1,
+      "inner": 0,
+      "from": 11406,
+      "count": 795
+    },
+    {
+      "id": 8310515,
+      "name": "Fethi Paşa Korusu",
+      "outer": 1,
+      "inner": 0,
+      "from": 12201,
+      "count": 1229
+    },
+    {
+      "id": 8310566,
+      "name": "Sultantepe Ahşap Köşkü Korusu",
+      "outer": 1,
+      "inner": 0,
+      "from": 13430,
+      "count": 367
+    }
+  ],
+  "categories": [
+    "OSM tree",
+    "residential plot",
+    "verge",
+    "lawn",
+    "garden or wooded"
+  ],
+  "counts": [
+    61,
+    540,
+    3828,
+    174,
+    9194
+  ],
+  "total": 13797,
+  "sha256": "265d3fede404898ff78d9296b652204d1f1c66e0c61c2982cb76439ec90db4bf",
+  "demSha256": "776a44fc019c661088f22e1f05491263184b4f7b97ac148c585de4503fe3eceb"
+}

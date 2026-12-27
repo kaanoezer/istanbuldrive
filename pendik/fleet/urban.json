@@ -1,0 +1,34 @@
+{
+  "name": "urban.bin",
+  "sha256": "3fc1926f175965304185c0c7ce8831b0c90c8c97051eb1e91a76ed9b070f66f9",
+  "size": 29424,
+  "sources": [
+    {
+      "id": 0,
+      "file": "0.glb",
+      "sha256": "9598b50cdf7d92d99584c36a2fb59b5e8818ac0a17c856d1215d2fb03164764b",
+      "license": "CC0-1.0",
+      "input": 5094,
+      "output": 1644,
+      "error": 0.002178052207455039
+    },
+    {
+      "id": 1,
+      "file": "1.glb",
+      "sha256": "1b43e9e798ec755a28bc55bd616903011370d5352a55f3556131f9d4d89d7c3b",
+      "license": "CC0-1.0",
+      "input": 5034,
+      "output": 1626,
+      "error": 0.0023200293071568012
+    },
+    {
+      "id": 5,
+      "file": "5.glb",
+      "sha256": "87ba6709af2298d185a36ac4b82346c501349a1b19bc3eb21b26683792111b2d",
+      "license": "CC0-1.0",
+      "input": 5780,
+      "output": 1630,
+      "error": 0.003141546854749322
+    }
+  ]
+}

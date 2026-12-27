@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-27",
+  "source": "© OpenStreetMap contributors, ODbL 1.0. Local Istanbul extract, same projection as network.json.",
+  "purpose": "Distant silhouette outside the 600 m road corridor. Closed, valid footprints with conservative terrain screening. No driving or interaction layers.",
+  "data": "Strings of 250 m windows. Left, right. Way id, height in metres, 0 explicit, 1 levels, 2 estimate. Absolute projected X and Z in centimetres then paired offsets from this origin. Ring closure implicit.",
+  "basements": "Use the existing independently licensed GLO-30 grid at run time. No elevations from that grid are embedded here.",
+  "count": 33054,
+  "bySource": {
+    "explicit": 3572,
+    "levels": 2610,
+    "fallback": 26872
+  },
+  "occupied": 223,
+  "sha256": "8bd9785fcf3ab679d5fd50f812aa9fd3dde8b85639d1f575f851c575c0999692"
+}

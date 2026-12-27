@@ -1,0 +1,55 @@
+{
+  "sources": [
+    {
+      "slug": "outdoor-ac-condenser",
+      "url": "https://mint.gg/free-3d-models/download/outdoor-ac-condenser.glb",
+      "page": "https://mint.gg/free-3d-models/outdoor-ac-condenser",
+      "creator": "Mint",
+      "license": "CC0-1.0",
+      "sha256": "8b1e635c269fb60a54470e1f9f306ec9299d668cb09015833b97f486da1aab4f",
+      "downloaded": "2026-12-27",
+      "span": [
+        0.8444276452064514,
+        0.9794625639915466,
+        0.39495211839675903
+      ],
+      "faces": 9493,
+      "flatInProjection": 2191,
+      "baseMaps": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ]
+    },
+    {
+      "slug": "house-balcony",
+      "url": "https://mint.gg/free-3d-models/download/house-balcony.glb",
+      "page": "https://mint.gg/free-3d-models/house-balcony",
+      "creator": "Mint",
+      "license": "CC0-1.0",
+      "sha256": "f98e769d0dc1cf314c486e4dd5081aa6e788308f791a29249cf5a1816b9360c6",
+      "downloaded": "2026-12-27",
+      "span": [
+        1.8878363370895386,
+        1.5187063217163086,
+        0.938895046710968
+      ],
+      "faces": 19696,
+      "flatInProjection": 7,
+      "baseMaps": [
+        [
+          2048,
+          2048
+        ]
+      ]
+    }
+  ],
+  "process": "Orthographic +Z UV bake with depth test. Crop condenser and guard. 256px tiles plus original interiors, hardware and glazing. No imported volume. Runtime dimensions in metres. WebP.",
+  "sha256": "156994edcce2b4a27f506b4a0ce4573a9668308c57cc80736207982c402ecde6",
+  "bytes": 88262
+}

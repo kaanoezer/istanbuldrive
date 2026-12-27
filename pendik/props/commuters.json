@@ -1,0 +1,66 @@
+{
+  "format": 1,
+  "processed": "2026-12-27",
+  "recipe": "scripts/commuters.mjs",
+  "sources": [
+    {
+      "slug": "man-with-hands-in-pockets",
+      "height": 1.79,
+      "sourceSha256": "5c51eb7ad6e63b94cd63415ee9f23226a7ee255c1804df7c9a2a0f1c3055a9c3",
+      "publisher": "Mint",
+      "url": "https://mint.gg/free-3d-models/download/man-with-hands-in-pockets.glb",
+      "source": "https://mint.gg/free-3d-models/man-with-hands-in-pockets",
+      "license": "CC0-1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceBytes": 1214564,
+      "input": 18580,
+      "near": 3268,
+      "far": 380
+    },
+    {
+      "slug": "woman-holding-phone",
+      "height": 1.68,
+      "sourceSha256": "e4dd67a9efa9bcff7464cdb4a893991b9ca21aa5e6641338f6f138e440b858e3",
+      "publisher": "Mint",
+      "url": "https://mint.gg/free-3d-models/download/woman-holding-phone.glb",
+      "source": "https://mint.gg/free-3d-models/woman-holding-phone",
+      "license": "CC0-1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceBytes": 2085832,
+      "input": 18866,
+      "near": 3268,
+      "far": 380
+    },
+    {
+      "slug": "man-in-casual-clothes",
+      "height": 1.76,
+      "sourceSha256": "b3a25bd422ce6115f305ab94facb96984840ae2df3b081d216796676299f764b",
+      "publisher": "Mint",
+      "url": "https://mint.gg/free-3d-models/download/man-in-casual-clothes.glb",
+      "source": "https://mint.gg/free-3d-models/man-in-casual-clothes",
+      "license": "CC0-1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceBytes": 1556244,
+      "input": 19330,
+      "near": 3268,
+      "far": 380
+    },
+    {
+      "slug": "woman-in-business-suit",
+      "height": 1.71,
+      "sourceSha256": "f3bd956dcf62958c5a7a0c85accf9d537700fd255d8f998929e02c7a40996680",
+      "publisher": "Mint",
+      "url": "https://mint.gg/free-3d-models/download/woman-in-business-suit.glb",
+      "source": "https://mint.gg/free-3d-models/woman-in-business-suit",
+      "license": "CC0-1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceBytes": 1761308,
+      "input": 19522,
+      "near": 3268,
+      "far": 380
+    }
+  ],
+  "file": "commuters.glb",
+  "bytes": 403192,
+  "sha256": "54202251a0d2bb4f8b6fc84313234a50f27c244a361386c2109f4b0d12fada14"
+}

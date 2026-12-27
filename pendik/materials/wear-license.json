@@ -1,0 +1,50 @@
+{
+  "title": "Aerial Asphalt 01",
+  "source": "https://polyhaven.com/a/aerial_asphalt_01",
+  "license": "CC0-1.0",
+  "terms": "https://polyhaven.com/license",
+  "processed": "2026-12-27",
+  "channels": "R diffuse luminance, G roughness, B ambient occlusion. Linear data tile, 30 m. The scan is sampled alongside the finer ambientCG asphalt normal map.",
+  "files": {
+    "Diffuse": {
+      "size": 2802005,
+      "md5": "4cb311fc7638c0b1d5e9641ca9c6ea78",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_asphalt_01/aerial_asphalt_01_diff_2k.jpg",
+      "sha256": "a85ce28b8e6ed90acb0234832969b27f5b73fe055a0d5b94f34fc2943d319fb5"
+    },
+    "arm": {
+      "size": 806322,
+      "md5": "2b02e8a625b029d537b7a0d319655272",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_asphalt_01/aerial_asphalt_01_arm_2k.jpg",
+      "sha256": "ce664ad5621446bee3f02dadf4efdf016d0eecf67c45ab93a4fd54f35fd89283"
+    }
+  },
+  "author": "Rob Tuytel",
+  "output": {
+    "name": "wear.webp",
+    "width": 1536,
+    "height": 1536,
+    "bytes": 798388,
+    "sha256": "871a60437f76ce5ee36727be5c5d269d31c5cb0ee7b65bac63e6c31a963fdee6",
+    "stats": [
+      [
+        100,
+        14.7,
+        10,
+        245
+      ],
+      [
+        197.9,
+        5.6,
+        141,
+        233
+      ],
+      [
+        192.1,
+        15.7,
+        74,
+        248
+      ]
+    ]
+  }
+}

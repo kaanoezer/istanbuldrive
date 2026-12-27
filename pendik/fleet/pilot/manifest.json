@@ -1,0 +1,56 @@
+[
+  {
+    "id": 0,
+    "slug": "beige-hatchback-car",
+    "publisher": "Mint",
+    "source": "https://mint.gg/free-3d-models/beige-hatchback-car",
+    "license": "CC0-1.0",
+    "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://mint.gg/free-3d-models/download/beige-hatchback-car.glb",
+    "sourceSha256": "c65ff042a8b8ed55d004d4238d42c7c2d1c84a7d268da15702d38c31f3ba1dbf",
+    "input": 19618,
+    "near": 20338,
+    "far": 5218,
+    "file": "0.glb",
+    "bytes": 510944,
+    "sha256": "da183d1564c9a474bd205700c993370fc1ad8427257d750a6c89b2bdce7fe806",
+    "creator": "Mint (publisher, no individual author credited)",
+    "downloaded": "2026-12-27",
+    "processing": "Mirror selected flank, fit to slot 0 preserving wheel radii, recess hubs, scale normals, WebP 1024/512, simplify far mesh, deduplicate, quantize and meshopt encode.",
+    "fit": {
+      "flank": 1,
+      "half": 0.405,
+      "front": 0.574,
+      "rear": -0.619,
+      "r": 0.151,
+      "edge": 0.401
+    }
+  },
+  {
+    "id": 4,
+    "slug": "passenger-minibus",
+    "publisher": "Mint",
+    "source": "https://mint.gg/free-3d-models/passenger-minibus",
+    "license": "CC0-1.0",
+    "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://mint.gg/free-3d-models/download/passenger-minibus.glb",
+    "sourceSha256": "174555eff49b38d7be63762e3495e04db1285c9a7d6745355cf30516327f0b9b",
+    "input": 19990,
+    "near": 20218,
+    "far": 4046,
+    "file": "4.glb",
+    "bytes": 423624,
+    "sha256": "84e274a490185dd7ebb90d0a97a71240e3b98c3ec598ed6497adaab07b473462",
+    "creator": "Mint (publisher, no individual author credited)",
+    "downloaded": "2026-12-27",
+    "processing": "Mirror selected flank, fit to slot 4 preserving wheel radii, recess hubs, scale normals, WebP 1024/512, simplify far mesh, deduplicate, quantize and meshopt encode.",
+    "fit": {
+      "flank": -1,
+      "half": 0.299,
+      "front": 0.547,
+      "rear": -0.425,
+      "r": 0.118,
+      "edge": 0.282
+    }
+  }
+]

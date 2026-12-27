@@ -1,0 +1,18 @@
+{
+  "source": "https://polyhaven.com/a/tree_small_02",
+  "author": "Rico Cilliers",
+  "license": "CC0-1.0",
+  "inputTriangles": 2062487,
+  "files": [
+    {
+      "file": "sprays.webp",
+      "bytes": 949332,
+      "sha256": "d7e9903afcb145a3d1f76809c0ab4f935fbfa4c23ae68cba22d9c24373329f9a"
+    },
+    {
+      "file": "shore-trees.webp",
+      "bytes": 365362,
+      "sha256": "37456f48ce83fe424fbf8b1d591b0c8696495f46a07d76e6bb9eecfb91994475"
+    }
+  ]
+}

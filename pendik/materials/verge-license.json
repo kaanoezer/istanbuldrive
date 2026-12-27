@@ -1,0 +1,56 @@
+{
+  "title": "Aerial Grass Rock",
+  "source": "https://polyhaven.com/a/aerial_grass_rock",
+  "license": "CC0-1.0",
+  "terms": "https://polyhaven.com/license",
+  "processed": "2026-12-27",
+  "channels": "15 m soil cover. R and G encode the tangent normal in OpenGL convention. B stores lightness multiplied by ambient occlusion. Linear data, no transfer curve on upload.",
+  "files": {
+    "Diffuse": {
+      "size": 2624635,
+      "md5": "024018554c0002620127749d1f585f3d",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_grass_rock/aerial_grass_rock_diff_2k.jpg",
+      "sha256": "1a2ddfa4652adbe00447b940c40019d46f4b88245bc1b341cdf622c2110b7bc5"
+    },
+    "arm": {
+      "size": 945301,
+      "md5": "1491ee517b5cf713639f3add1b91c933",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_grass_rock/aerial_grass_rock_arm_2k.jpg",
+      "sha256": "a7daabd9aa877f861ced2830b792709f31a399324db47df2bdac256c0414fc14"
+    },
+    "nor_gl": {
+      "size": 3799025,
+      "md5": "0c5423ce365169df7c242933b5137696",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_grass_rock/aerial_grass_rock_nor_gl_2k.jpg",
+      "sha256": "c6aa14b042ce243f93a6ca807f46a085711c23ad316b104578e92df7770ee285"
+    }
+  },
+  "author": "Rob Tuytel",
+  "output": {
+    "name": "verge.webp",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 550738,
+    "sha256": "5cac994fb9ff89e61b2bc476aad4e2d19c9f7c221611e973ee201b1723d295d9",
+    "stats": [
+      [
+        127.6,
+        18.4,
+        8,
+        232
+      ],
+      [
+        128,
+        16.9,
+        33,
+        229
+      ],
+      [
+        71.9,
+        13.2,
+        0,
+        178
+      ]
+    ]
+  }
+}

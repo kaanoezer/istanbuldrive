@@ -1,0 +1,18 @@
+{
+  "source": "https://polyhaven.com/a/tree_small_02",
+  "author": "Rico Cilliers",
+  "license": "CC0-1.0",
+  "processed": "2026-12-27",
+  "input": {
+    "file": "shore-trees.webp",
+    "sha256": "37456f48ce83fe424fbf8b1d591b0c8696495f46a07d76e6bb9eecfb91994475"
+  },
+  "output": {
+    "file": "road-trees.webp",
+    "bytes": 31610,
+    "sha256": "37dfce2ed0108be8bc885895fe10d17113b5b7f9501b2149cd0d446ece2086c3",
+    "width": 512,
+    "height": 128
+  },
+  "processing": "Orthographic CC0 views centered at the roots, resized and tinted for the mainline tree impostors."
+}

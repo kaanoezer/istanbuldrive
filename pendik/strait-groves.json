@@ -1,0 +1,15 @@
+{
+  "source": "OpenStreetMap contributors, ODbL 1.0, same cached corridor as strait.bin",
+  "method": "Trees in OSM vegetation polygons have estimated positions, species and height. Excluded buildings, major paths, water, parking and the close road bed.",
+  "polygonCount": 783,
+  "counts": [
+    124,
+    49,
+    191,
+    4084,
+    20594
+  ],
+  "total": 25042,
+  "bytes": 200336,
+  "sha256": "4a21c7a64627c496761819e1991cec2df7f2e0c505550117849b09722ce67e9d"
+}

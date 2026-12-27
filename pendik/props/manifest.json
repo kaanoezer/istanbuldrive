@@ -1,0 +1,52 @@
+[
+  {
+    "key": "shrub_02",
+    "author": "Rico Cilliers",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/shrub_02",
+    "input": 27254,
+    "near": 27254,
+    "far": 6492,
+    "sizes": [
+      [
+        1024,
+        1024
+      ],
+      [
+        512,
+        512
+      ],
+      [
+        512,
+        512
+      ]
+    ],
+    "bytes": 2385472,
+    "sha256": "46184163ecdee1014f3371a3f75073e23a37d32ebb678d2d4c840f7a0b4a021d"
+  },
+  {
+    "key": "shrub_03",
+    "author": "Rico Cilliers",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/shrub_03",
+    "input": 8287,
+    "near": 8287,
+    "far": 1982,
+    "sizes": [
+      [
+        1024,
+        1024
+      ],
+      [
+        512,
+        512
+      ],
+      [
+        512,
+        512
+      ]
+    ],
+    "bytes": 1853464,
+    "sha256": "6aae214057123beffc712d173892c08c9fa564d9ab00031047dd2fb88b9d9d24"
+  }
+]

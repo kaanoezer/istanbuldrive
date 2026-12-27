@@ -1,0 +1,28 @@
+{
+  "author": "Rico Cilliers",
+  "source": "https://polyhaven.com/a/grass_medium_02",
+  "license": "CC0-1.0",
+  "inventory": [
+    {
+      "name": "grass_medium_02_a",
+      "input": 714,
+      "triangles": 150,
+      "error": 0.01134917326271534
+    },
+    {
+      "name": "grass_medium_02_c",
+      "input": 1215,
+      "triangles": 202,
+      "error": 0.011562895029783249
+    },
+    {
+      "name": "grass_medium_02_e",
+      "input": 1664,
+      "triangles": 246,
+      "error": 0.01371856965124607
+    }
+  ],
+  "file": "verge-grass.glb",
+  "bytes": 195820,
+  "sha256": "a6a6858f9a7f5a8d526fc7f497fe0bf628ab23408dec395e9ca589c9cf85f27c"
+}
